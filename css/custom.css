@@ -1,0 +1,258 @@
+/* =========================
+   Sakura Restaurant Styles
+   ========================= */
+
+/* Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@500&family=Poppins:wght@400;500&display=swap');
+
+:root {
+  --primary-color: #b33c6a;    /* Sakura pink-red */
+  --secondary-color: #f7e6eb;  /* Light cherry blossom */
+  --accent-color: #6f4e37;     /* Earthy brown */
+  --dark-text: #2c2c2c;
+  --light-bg: #fff;
+}
+
+/* General */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: var(--light-bg);
+  color: var(--dark-text);
+  scroll-behavior: smooth;
+  line-height: 1.6;
+}
+
+h1, h2, h3 {
+  font-family: 'Noto Serif JP', serif;
+  color: var(--primary-color);
+}
+
+section {
+  padding: 80px 0;
+}
+
+/* Navbar */
+.navbar {
+  background: rgba(255, 255, 255, 0.95);
+  font-weight: 500;
+  transition: background 0.3s ease;
+}
+.navbar .nav-link {
+  color: var(--dark-text);
+  transition: color 0.3s;
+}
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+  color: var(--primary-color);
+}
+
+/* =========================
+   Hero Section
+   ========================= */
+#home {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+
+  /* Fixed background path */
+  background-image: linear-gradient(rgba(0,0,0,0.25), rgba(0,0,0,0.25)), url("../assets/images/hero.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+#home h1,
+#home p {
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.6);
+}
+
+/* Buttons */
+.btn-primary {
+  background: var(--primary-color);
+  border: none;
+}
+.btn-primary:hover {
+  background: #912f53;
+}
+.btn-outline-light:hover {
+  background: #fff;
+  color: var(--primary-color);
+}
+
+/* Section Titles */
+section h2 {
+  text-align: center;
+  font-weight: 600;
+  margin-bottom: 40px;
+  position: relative;
+}
+section h2::after {
+  content: '';
+  width: 80px;
+  height: 3px;
+  background: var(--primary-color);
+  display: block;
+  margin: 10px auto 0;
+  border-radius: 2px;
+}
+
+/* =========================
+   Section Backgrounds
+   ========================= */
+#about {
+  background: linear-gradient(135deg, #fde2e4, #f9c5d1);
+}
+
+#menu {
+  background: linear-gradient(135deg, #fce4ec, #f8bbd0);
+}
+
+#gallery {
+  background: linear-gradient(135deg, #f8bbd0, #f3c6d6);
+}
+
+#testimonials {
+  background: linear-gradient(135deg, #ffdde1, #fbb1c6);
+  color: #2c2c2c;
+}
+
+#contact {
+  background: linear-gradient(135deg, #ffe4ec, #fbb8d4);
+}
+
+/* About Us image */
+#about img {
+  width: 100%;
+  max-width: 400px;
+  max-height: 350px;
+  object-fit: cover;
+  border-radius: 15px;
+  display: block;
+  margin: 0 auto;
+}
+
+/* Menu Cards */
+#menu .card {
+  border: none;
+  border-radius: 15px;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+#menu .card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+#menu .card-img-top {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+#menu .card-body {
+  padding: 15px;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+#menu .card-title {
+  font-weight: 600;
+  color: var(--primary-color);
+  font-size: 1.1rem;
+  margin-bottom: 5px;
+}
+#menu .card-text {
+  margin-bottom: 10px;
+}
+.price {
+  font-weight: bold;
+  color: var(--accent-color);
+  font-size: 1.1rem;
+  margin-top: auto;
+}
+
+/* Gallery */
+.gallery-thumb {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.gallery-thumb:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+/* =========================
+   Testimonials Section
+========================= */
+#testimonials {
+  background: linear-gradient(135deg, #fce4ec, #f8bbd0); /* Soft pink gradient */
+  color: #2c2c2c; /* Dark text for readability */
+  padding: 80px 0;
+}
+
+#testimonials h2 {
+  color: var(--primary-color);
+  margin-bottom: 50px;
+}
+
+.testimonial-card {
+  background: #fff; /* White card for contrast */
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  padding: 30px;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.testimonial-card p {
+  font-size: 1.1rem;
+  font-style: italic;
+  color: #2c2c2c;
+}
+
+.testimonial-card .reviewer {
+  margin-top: 15px;
+  font-weight: 600;
+  color: var(--primary-color);
+}
+
+
+/* Contact */
+#contact h5 {
+  color: var(--primary-color);
+}
+#contact p {
+  margin-bottom: 10px;
+}
+#contact form .form-control:focus {
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 0.25rem rgba(179,60,106,0.25);
+}
+
+/* Footer */
+footer {
+  background: var(--accent-color);
+  color: #fff;
+  text-align: center;
+  padding: 20px 0;
+}
+footer a img {
+  filter: invert(1);
+  margin: 0 10px;
+  transition: transform 0.3s ease;
+}
+footer a img:hover {
+  transform: scale(1.2);
+}
+
